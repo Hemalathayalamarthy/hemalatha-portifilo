@@ -1,0 +1,113 @@
+      <div class="section-gap"></div>
+
+      <!-- CRITICAL DECISIONS SECTION -->
+      <section id="critical-decisions" class="decisions-section" style="margin-top:40px;">
+
+        <!-- Pill heading -->
+        <div class="decisions-pill">Design Decision 01</div>
+
+        <div class="decision-item" style="margin-top:20px;">
+          <span class="decision-num">01.</span>
+          <p class="decision-text">Why Every Kitchen Stage Didn't Deserve Equal Attention</p>
+        </div>
+
+        <!-- Intro -->
+        <div style="width: 100%; margin-top: 20px; padding: 0 10px;">
+            <p class="decisions-sub" style="font-weight:400; font-size:1.1rem; line-height:1.6; color: var(--accent); margin-bottom: 20px;">
+              <i>"Not because some stages were less important—but because they weren't important at the same moment."</i>
+            </p>
+            <p class="journey-body" style="margin-bottom:12px;">When I started designing KitchenOS, I believed that if the Order Manager was responsible for the entire kitchen, they should be able to see the entire kitchen.</p>
+            <p class="journey-body" style="margin-bottom:12px;">That idea felt obvious.</p>
+            <p class="journey-body" style="margin-bottom:12px;">The more information I showed, the easier it would be for them to monitor operations and make decisions. So, I designed my first dashboard around complete visibility. Incoming Orders, Batch Suggestions, Cooking, Ready, and Packed all shared the same space because I thought every stage deserved equal importance.</p>
+            <p class="journey-body" style="margin-bottom:12px;">At first, I was convinced this was the right direction. The dashboard looked complete. Nothing was hidden. Everything the manager needed was visible.</p>
+        </div>
+
+        <!-- Cards -->
+        <div class="evo-cards-wrapper" style="margin-top: 32px;">
+          
+          <!-- Iteration 01 -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Iteration 01 — Designing for Complete Visibility</h3>
+                
+                <p class="evo-card-desc">As I started reviewing the Order Manager's journey, I noticed something I had completely overlooked.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The kitchen might operate as one continuous workflow, but the manager doesn't think that way.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">When a new order arrives, they don't immediately look at Cooking or Packed. Their first priority is accepting orders. Once enough orders are accepted, their attention naturally shifts to Batch Suggestions.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Cooking, Ready, and Packed only become important when they need to track an order, investigate a delay, or respond to an unexpected situation.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">That observation changed my perspective. I realised I had designed the dashboard around the kitchen's process instead of the manager's priorities. Every section was important. But not every section was important at the same moment.</p>
+                
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">The Real Problem</h4>
+                <p class="evo-card-desc">Initially, I thought my challenge was making sure no information was hidden. But the real problem wasn't missing information. It was competing information.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">By giving every section equal visual importance, I was unintentionally asking the manager to decide where to look first before they could even start working.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The dashboard was supposed to simplify decision-making. Instead, it introduced another decision.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">It reminded me of something simple from everyday life. Imagine your favourite five dishes are served together on one plate. You love all of them. But choosing what to eat first suddenly becomes harder. Not because the food is bad. But because everything is competing equally for your attention.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">That's exactly what was happening inside my dashboard.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Iteration 01 Dashboard)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Iteration 01</p>
+          </div>
+
+          <!-- Iteration 02 -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Iteration 02 — Prioritising the Workflow</h3>
+                
+                <p class="evo-card-desc">To solve this, I completely changed how I organised the interface. Instead of treating every stage equally, I started designing around the manager's workflow.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Incoming Orders became the primary focus because accepting orders is the manager's first responsibility. Batch Suggestions stayed closely connected because batching naturally follows order acceptance.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Cooking, Ready, and Packed were still available, but they no longer demanded constant attention.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The interface immediately felt lighter. Managers could focus on the task in front of them instead of processing everything at once. For the first time, the dashboard started guiding attention instead of competing for it.</p>
+
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">Another Challenge Appeared</h4>
+                <p class="evo-card-desc">Although the interface became much cleaner, another question emerged. What happens when a customer calls asking about an order? Or when a delay occurs in the kitchen?</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The manager still needs to know what's happening in Cooking, Ready, or Packed. Just not all the time.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">That was when I realised something important. Information shouldn't appear simply because it exists. It should appear when it helps the user achieve their current goal.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Just like an e-commerce product card shows only the most important information first, while the remaining details are available when you open the product page, the dashboard should reveal information based on what the manager needs at that moment.</p>
+
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">The Shift That Changed My Thinking</h4>
+                <p class="evo-card-desc">I stopped asking, <strong>"How can I show everything?"</strong> and started asking, <strong>"What does the manager need to focus on right now?"</strong></p>
+                <p class="evo-card-desc" style="margin-top:10px;">That single question changed every design decision that followed. Instead of designing for visibility, I started designing for prioritisation. Instead of making every stage equally important, I helped the manager focus on the next meaningful action.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Iteration 02 Dashboard)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Iteration 02</p>
+          </div>
+
+          <!-- Final Design -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Final Design</h3>
+                
+                <p class="evo-card-desc">The final dashboard prioritises Incoming Orders and Batch Suggestions because those are where the manager spends most of their time making operational decisions.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Cooking, Ready, and Packed remain accessible, but they no longer compete for immediate attention. They become relevant only when the manager intentionally needs to track an order, investigate an issue, or respond to an exception.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Rather than overwhelming managers with every possible decision, the interface now supports the right decision at the right moment.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">This not only creates a calmer experience but also improves operational efficiency. Managers can accept orders faster, create batches more efficiently, reduce unnecessary context switching, and maintain smoother order flow during busy hours. By helping managers focus on what matters first, the design supports faster order processing, better batching decisions, and fewer operational delays across the kitchen.</p>
+
+                <h4 style="color:var(--accent); font-size: 1.1rem; margin-top:24px; margin-bottom:10px;">What I Learned</h4>
+                <p class="evo-card-desc" style="font-weight: 500; font-size: 0.95rem; color: var(--text); line-height: 1.7;">
+                  I started this project believing that better dashboards showed more information. I finished it understanding that better dashboards respect attention. Every piece of information may be valuable, but not every piece deserves equal priority. Designing isn't about making everything visible—it's about helping people focus on what matters most, exactly when they need it.
+                </p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Final Dashboard)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Final Design</p>
+          </div>
+        </div>
+
+      </section>
+

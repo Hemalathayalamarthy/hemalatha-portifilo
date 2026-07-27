@@ -1,0 +1,87 @@
+      <div class="section-gap"></div>
+
+      <!-- CRITICAL DECISIONS SECTION -->
+      <section id="critical-decisions" class="decisions-section" style="margin-top:40px;">
+
+        <!-- Pill heading -->
+        <div class="decisions-pill">Design Decision 01</div>
+
+        <div class="decision-item" style="margin-top:20px;">
+          <span class="decision-num">01.</span>
+          <p class="decision-text">From Complete Visibility to Meaningful Prioritization</p>
+        </div>
+
+        <p class="decisions-sub" style="font-weight:400; font-size:1rem; margin-top:20px; line-height:1.6; padding: 0 10px;">
+          <i>"I believed giving the Order Manager complete visibility would help them make better decisions. Instead, it made every decision harder."</i>
+        </p>
+
+        <!-- Version 1 -->
+        <div class="evo-cards-wrapper" style="margin-top: 24px;">
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Initial Approach: Complete Visibility</h3>
+                <p class="evo-card-desc">When I first designed the dashboard, my goal was simple: provide complete visibility into the kitchen. Since the Order Manager oversees the entire operation, I assumed displaying every stage—Incoming Orders, Batch Suggestions, Cooking, Ready, and Packed—on a single screen would help them stay informed and make faster decisions.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">At first, this felt like the right approach. Every piece of operational information was visible, eliminating the need to switch between screens.</p>
+                <p class="evo-card-desc" style="margin-top:12px;font-style:italic;">Insight:</p>
+                <p class="evo-card-desc">The Order Manager doesn't monitor every stage equally. Their attention naturally follows the flow of work. They first process incoming orders, then create batches. Cooking, Ready, and Packed become important only when tracking a specific order or handling an exception.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">When every section on the dashboard has the same visual importance, users must first decide where to look before deciding what to do. According to Hick's Law, increasing the number of equally important choices increases the time required to make a decision. Rather than helping managers work faster, the interface unintentionally increased cognitive effort.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">I also recognized the need for <strong>Progressive Disclosure</strong>. Users don't need every operational detail at every moment. They need the right information at the right time. By showing only the information that supports the current task, the interface can reduce cognitive load without removing access to important data.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Version 1 Dashboard Image)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Version 1</p>
+          </div>
+
+          <!-- Version 2 -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Second Approach: Complete Separation</h3>
+                <p class="evo-card-desc">Based on these insights, I redesigned the dashboard by separating operational stages into dedicated workspaces. Incoming Orders became the primary workspace, while Cooking, Ready, and Packed were moved into separate sections.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The interface immediately felt cleaner and easier to scan. Managers could focus on processing new orders without being distracted by less relevant information.</p>
+                <p class="evo-card-desc" style="margin-top:12px;font-style:italic;">Insight:</p>
+                <p class="evo-card-desc">However, usability testing of my own workflow revealed another issue. Whenever managers wanted to quickly check the status of an order, they had to leave their current workspace, navigate to another screen, and then return to continue their task.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Although I had reduced visual complexity, I had increased interaction cost.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Version 2 Dashboard Image)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Version 2</p>
+          </div>
+
+          <!-- Final Version -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Final Design: Meaningful Prioritization</h3>
+                <p class="evo-card-desc">Instead of choosing between complete visibility and complete separation, I redesigned the experience around decision priority.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The final dashboard keeps Incoming Orders and Batch Suggestions as the primary focus because they represent the manager's most frequent responsibilities. Cooking, Ready, and Packed remain accessible, but they no longer compete for attention. They become available only when the manager intentionally needs them.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">This transformed the dashboard from a screen that displays information into a workspace that supports decision-making.</p>
+
+                <h4 style="color:var(--text); font-size: 1rem; margin-top:20px; margin-bottom:10px;">Impact</h4>
+                <p class="evo-card-desc"><strong>For users:</strong> It reduces cognitive load, minimizes unnecessary navigation, and helps managers focus on their immediate responsibilities.</p>
+                <p class="evo-card-desc" style="margin-top:6px;"><strong>For the business:</strong> Supporting faster order processing and more efficient batching contributes to key operational goals such as improving on-time dispatch, reducing rider waiting time, and minimizing ready-but-cold orders identified in the KitchenOS project brief.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Final Dashboard Image)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Final Dashboard</p>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+

@@ -1,0 +1,122 @@
+      <div class="section-gap"></div>
+
+      <!-- CRITICAL DECISIONS SECTION -->
+      <section id="critical-decisions" class="decisions-section" style="margin-top:40px;">
+
+        <!-- Pill heading -->
+        <div class="decisions-pill">Design Decision 01</div>
+
+        <div class="decision-item" style="margin-top:20px;">
+          <span class="decision-num">01.</span>
+          <p class="decision-text">Designing Beyond Visibility</p>
+        </div>
+
+        <!-- Intro -->
+        <div style="width: 100%; margin-top: 20px; padding: 0 10px;">
+            <p class="decisions-sub" style="font-weight:400; font-size:1.1rem; line-height:1.6; color: var(--accent); margin-bottom: 20px;">
+              <i>"I thought the more the manager could see, the easier their job would become. I was wrong."</i>
+            </p>
+            <p class="journey-body" style="margin-bottom:12px;">When I first started designing KitchenOS, I was focused on one idea—<strong>visibility</strong>.</p>
+            <p class="journey-body" style="margin-bottom:12px;">The Order Manager is responsible for almost every operational decision inside a cloud kitchen. They accept incoming orders, create batches, monitor food preparation, check packed orders, and handle unexpected situations throughout the day.</p>
+            <p class="journey-body" style="margin-bottom:12px;">Because they oversee the entire operation, I assumed they should be able to see everything on one screen.</p>
+            <p class="journey-body" style="margin-bottom:12px;">It sounded like the obvious solution.</p>
+            <p class="journey-body" style="margin-bottom:12px;">If every stage was visible, they wouldn't need to switch between pages. Every update would always be in front of them.</p>
+            <p class="journey-body">So I designed my first dashboard around that idea.</p>
+        </div>
+
+        <!-- Cards -->
+        <div class="evo-cards-wrapper" style="margin-top: 32px;">
+          
+          <!-- Iteration 01 -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Iteration 01 — Everything, in One Place</h3>
+                
+                <p class="evo-card-desc">The dashboard displayed <strong>Incoming Orders, Batch Suggestions, Cooking, Ready, and Packed</strong> together.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Looking at it, I felt confident. It covered the complete workflow. Nothing was hidden. Nothing was missing.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">But the more I walked through the Order Manager's journey, the more something felt off. The dashboard looked busy, yet the manager's work wasn't.</p>
+                
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">A Small Observation Changed Everything</h4>
+                <p class="evo-card-desc">Instead of looking at the interface, I started thinking about the person using it.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">When a new order arrives... Does the manager immediately check Cooking? No.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Do they first check Packed? Again, no.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">They start with <strong>Incoming Orders</strong>. Once those orders are accepted, their attention naturally moves to <strong>Batch Suggestions</strong>.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Only after that do Cooking, Ready, or Packed become important—and even then, only when they need to track an order or resolve an exception.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">That was the moment everything clicked. The manager wasn't trying to monitor the entire kitchen. They were simply trying to make the <strong>next decision</strong>.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">My dashboard was helping them see everything. But it wasn't helping them decide anything.</p>
+
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">Rethinking the Experience</h4>
+                <p class="evo-card-desc">I realised the problem wasn't the amount of information. It was the way I had prioritised it.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Every section looked equally important. As a result, managers had to decide where to focus before they could actually start working.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Instead of reducing effort, I had unintentionally created one extra decision at the beginning of every task. I didn't need to remove information. I needed to remove competition for attention.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Version 1 Dashboard Image)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Iteration 01</p>
+          </div>
+
+          <!-- Iteration 02 -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Iteration 02 — Separating the Workflow</h3>
+                
+                <p class="evo-card-desc">To solve this, I separated the operational stages into dedicated workspaces.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Incoming Orders became the primary workspace. Cooking, Ready, and Packed were moved into their own sections.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The interface immediately felt lighter. Cleaner. Managers could now focus on accepting orders without being distracted by everything else.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">For the first time, the dashboard felt calm. I thought I had finally solved the problem.</p>
+
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">But Real Workflows Aren't That Simple</h4>
+                <p class="evo-card-desc">Then I imagined a real lunch rush. A customer calls asking about an order.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The manager now has to leave Incoming Orders, open another screen, check Cooking, and return to continue processing orders.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Nothing was confusing anymore. But the workflow had become longer. I had removed visual clutter. At the same time, I had introduced unnecessary movement between screens.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The solution had fixed one problem while quietly creating another.</p>
+
+                <h4 style="color:var(--text); font-size: 0.95rem; margin-top:20px; margin-bottom:10px;">The Real Answer</h4>
+                <p class="evo-card-desc">At that point, I stopped asking, <strong>"How can I organise the kitchen?"</strong></p>
+                <p class="evo-card-desc" style="margin-top:10px;">Instead, I asked, <strong>"How can I support the manager's next decision?"</strong></p>
+                <p class="evo-card-desc" style="margin-top:10px;">That single question changed the direction of my design.</p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Version 2 Dashboard Image)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Iteration 02</p>
+          </div>
+
+          <!-- Final Design -->
+          <div class="evo-card">
+            <div class="evo-card-content">
+              <div class="evo-card-text">
+                <h3 class="evo-card-title">Final Design</h3>
+                
+                <p class="evo-card-desc">The final dashboard prioritises <strong>Incoming Orders</strong> and <strong>Batch Suggestions</strong>, because that's where the manager spends most of their time making decisions.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Cooking, Ready, and Packed remain available, but they no longer compete for attention. They become part of the workflow only when the manager intentionally needs them.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">Instead of asking the manager to adapt to the interface, the interface now adapts to the manager's workflow.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">The result is a dashboard that feels focused during busy hours while still providing complete operational awareness when it's needed.</p>
+                <p class="evo-card-desc" style="margin-top:10px;">By helping managers focus on the right task at the right moment, the design also supports operational goals such as faster order processing, more efficient batching, smoother dispatch, and reduced delays during peak hours.</p>
+
+                <h4 style="color:var(--accent); font-size: 1.1rem; margin-top:24px; margin-bottom:10px;">What I Learned</h4>
+                <p class="evo-card-desc" style="font-weight: 500; font-size: 0.95rem; color: var(--text); line-height: 1.7;">
+                  Designing a dashboard isn't about showing everything. It's about understanding what deserves the user's attention first. Once I shifted my focus from visibility to decision-making, every design choice became much clearer.
+                </p>
+              </div>
+              <div class="evo-card-img-wrap">
+                <div style="width:100%; aspect-ratio:4/3; background:#1a1a18; display:flex; align-items:center; justify-content:center; border:1px dashed rgba(6,182,212,0.3); border-radius:10px; color:#9e9a92;">
+                    *(Screenshot: Final Dashboard Image)*
+                </div>
+              </div>
+            </div>
+            <p class="evo-iteration-label">Final Design</p>
+          </div>
+        </div>
+
+      </section>
+
